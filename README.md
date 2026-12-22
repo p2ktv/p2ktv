@@ -1,18 +1,8 @@
-### Hi, I'm Paul
+<img src="./assets/p-hero.png" alt="Paul Schaper, software engineer in Hanover, Germany. Backend systems and the products on top of them." width="100%">
 
-Software engineer building backend systems and the products around them, mostly tools for online communities and creators. Studying applied computer science in Hanover.
+<a href="https://automod.xyz"><img src="./assets/p-t-am.png" alt="AutoMod: founder. All-in-one Discord bot with a web dashboard, 59,000+ servers." width="50%"></a><a href="https://modlog.tv"><img src="./assets/p-t-ml.png" alt="ModLog: co-founder and CTO. Moderation and compliance for Twitch streamers." width="50%"></a>
+<a href="https://github.com/p2ktv/bsonix"><img src="./assets/p-t-bx.png" alt="bsonix: fully typed async ODM for MongoDB." width="50%"></a><a href="https://github.com/p2ktv/envly"><img src="./assets/p-t-ev.png" alt="envly: type-safe environment variable validation for Python." width="50%"></a>
 
-**Currently**
+<img src="./assets/p-stack.png" alt="Stack: Python, TypeScript, FastAPI, NestJS, Next.js, tRPC, PostgreSQL, MongoDB, Redis, Kafka, Docker, Cloudflare" width="100%">
 
-- [AutoMod](https://automod.xyz): founder. An all-in-one Discord bot for moderation, automations and community management, with a web dashboard.
-- [ModLog](https://modlog.tv): co-founder and CTO. Moderation and compliance for Twitch streamers and their teams.
-
-**Open source**
-
-- [envly](https://github.com/p2ktv/envly): minimal, type-safe environment variable validation for Python.
-
-**Stack**
-
-Python · TypeScript · FastAPI · NestJS · Next.js · tRPC · PostgreSQL · MongoDB · Redis · Kafka · Docker · Cloudflare
-
-[p2k.dev](https://p2k.dev) · [LinkedIn](https://www.linkedin.com/in/pschaper/)
+<p align="center"><sub><a href="https://p2k.dev">p2k.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/pschaper/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://bsonix.automod.xyz">bsonix docs</a></sub></p>
